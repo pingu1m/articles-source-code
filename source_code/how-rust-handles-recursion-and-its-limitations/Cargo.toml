@@ -1,0 +1,7 @@
+[package]
+name = "how-rust-handles-recursion-and-its-limitations"
+version = "0.1.0"
+edition = "2021"
+description = "Code examples for the article: How Rust Handles Recursion and Its Limitations"
+
+[dependencies]
